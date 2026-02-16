@@ -1,0 +1,62 @@
+*{
+    font-family: "Patrick Hand SC", cursive;
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    text-align: center;
+    font-size: 30px;
+    background-color: rgb(255, 153, 0);
+    color: rgb(255, 255, 255);
+    margin-bottom: 80px;
+    border-radius:0 0 10px 10px;
+    box-shadow: 2px 2px black;
+}
+
+body{
+    background-color: rgb(233, 228, 223);
+}
+
+#campoFrases{
+    max-width: 600px;
+    padding: 20px;
+    margin: auto;
+    text-align: center;
+    font-size: 40px;
+    border: solid 1px gray;
+    background-color: rgb(224, 214, 202);
+    border-radius: 10px;
+    box-shadow: 8px 8px black;
+}
+
+#gerate{
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 160px;
+    height: 40px;
+
+    font-size: 18px;
+    border-radius: 10px;
+    box-shadow: 2px 2px black;
+    cursor: pointer;
+}
+
+#gerate:hover{
+    background-color: rgb(179, 179, 179);
+    padding: 7px;
+}
+
+@media screen and (max-width: 600px), screen and (max-height: 100vh){
+
+    #campoFrases{
+        margin-bottom: 200px;
+    }
+
+    #gerate {
+        position: relative;
+    }
+    
+}
